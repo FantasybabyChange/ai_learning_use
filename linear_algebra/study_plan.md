@@ -9,6 +9,14 @@
 - 能够使用Python实现常见的线性代数运算
 - 为后续学习深度学习和大模型打下坚实基础
 
+## 教材方案：主教材 + 补缺
+
+主教材：[Immersive Linear Algebra](https://immersivemath.com/ila/learnmore.html)（在线交互式教材，英文，共10章，需浏览器支持 WebGL）
+
+- 第1-2周以它为主：Ch2-8 覆盖向量/点积/矩阵/高斯消元/秩，Ch9-10 覆盖线性变换/特征值，交互式图示利于建立几何直觉
+- 配合 3Blue1Brown《线性代数的本质》视频（B站有中文字幕，15集约3小时）
+- 覆盖缺口：书中无 SVD/QR/Cholesky/PCA（更新停在2020年），第3周改用 MIT 18.06（Gilbert Strang）SVD 相关几讲（Lecture 29-30）或《Mathematics for Machine Learning》第4章（免费 PDF：mml-book.github.io）补齐
+
 ## 第一周：基础概念
 
 ### 学习内容
@@ -27,6 +35,7 @@
 - 在`basics/`目录中运行示例代码
 
 ### 学习资源
+- 主教材：Immersive Linear Algebra Ch2-8（向量/点积/叉积/高斯消元/矩阵/行列式/秩）
 - 阅读`basics/README.md`
 - 运行`basics/vectors_and_matrices.py`
 
@@ -48,6 +57,8 @@
 - 在`decompositions/eigen_decomposition.py`中学习PCA
 
 ### 学习资源
+- 主教材：Immersive Linear Algebra Ch9-10（线性映射/特征值与特征向量）
+- PCA 书中未覆盖，参考 MML 第5章或本目录`decompositions/eigen_decomposition.py`
 - 阅读`decompositions/README.md`
 - 运行`decompositions/eigen_decomposition.py`
 
@@ -72,6 +83,7 @@
 - 在`decompositions/`目录中运行所有示例
 
 ### 学习资源
+- 补缺教材：MIT 18.06 Lecture 29-30（SVD）或 MML 第4章（主教材未覆盖矩阵分解）
 - 运行`decompositions/svd.py`
 - 运行`decompositions/qr_decomposition.py`
 - 运行`decompositions/cholesky_decomposition.py`
